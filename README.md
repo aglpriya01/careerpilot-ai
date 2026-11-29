@@ -4,10 +4,9 @@ Built for the **UnsaidTalks Hackathon (29 Nov 2026)**. CareerPilot moves a stude
 
 ## Demo video
 
-> **Screen recording of the working project:** `PASTE YOUR GOOGLE DRIVE LINK HERE`
+> **Screen recording of the working project:** https://drive.google.com/file/d/1CtuzOoAKZdMKmTxZaew2OweUjv86-k5o/view?usp=drive_link
 > (Set sharing to "Anyone with the link can view".)
 
-Live hosted version (optional): `PASTE URL HERE`
 
 ## Focus: three features, done properly
 
@@ -98,5 +97,4 @@ Skill levels: 0 None, 1 Beginner, 2 Basic, 3 Intermediate, 4 Advanced.
 - Profiles are stored locally in SQLite and identified by a browser-held id (no login in this MVP).
 
 ## License
-MIT
-https://drive.google.com/file/d/1CtuzOoAKZdMKmTxZaew2OweUjv86-k5o/view?usp=drive_link
+
