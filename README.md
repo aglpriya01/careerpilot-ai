@@ -35,7 +35,7 @@ The design principle is **"AI proposes, the engine verifies"**:
 | Gap analysis | Interprets the gap table, proposes quick wins | Levels, gaps and hours come from the engine |
 | **Roadmap** | Groups/orders the task pool into phases, names them, writes per-task tips and a coach note | Must use **every task exactly once**, keep per-skill level order and prerequisites; **week allocation is computed by the engine**. Invalid output falls back to the rule-based plan |
 
-Every AI card shows an **AI-generated** or **Rule-based** badge. **Without an API key the whole app still works** (rule-based mode), so reviewers can run it instantly.
+Every AI card shows an **AI-generated** or **Rule-based** badge. **Without an API key the whole app still works** (rule-based mode), so reviewers can run it instantly.  Note: AI features call the Google Gemini API (gemini-2.5-flash). If the API is overloaded (HTTP 503) or no key is set, the app automatically falls back to its rule-based engine so it never breaks. Every card shows an "AI-generated" or "Rule-based" badge.
 
 ### Providers (standard library HTTP, no SDKs)
 Set one in your environment or a `.env` file:
